@@ -1,0 +1,38 @@
+# Ignorer tout par défaut
+*
+
+# Garder ce fichier
+!.gitignore
+
+# Dépendances et doc
+!requirements.txt
+!README.md
+
+# Module Kinexon (code API)
+!kinexon/
+!kinexon/*.py
+!kinexon/__init__.py
+
+# Scripts de téléchargement
+!download_positions.py
+!download_jumps.py
+
+# Image du terrain (pas sensible)
+!logs/
+!logs/terrain.png
+
+# Template credentials (sans les vraies clés)
+!logs/api_keys.json.example
+
+# Exclure explicitement les credentials réels
+logs/api_keys.json
+
+# Exclure les données, résultats et notebooks
+sessions/
+results/
+resultats/
+kalman_output/
+save/
+__pycache__/
+**/__pycache__/
+*.pyc
